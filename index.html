@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hooked by Maelijah</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #d4af37, #f5e6a9);
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-style: italic;
+            margin-top: 8px;
+        }
+
+        nav {
+            background-color: #fff8dc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #b8860b;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #fffaf0;
+        }
+
+        .hero h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #b8860b;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .product-card {
+            border: 1px solid #f0e68c;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product-card h3 {
+            margin: 15px 0 10px;
+            color: #b8860b;
+        }
+
+        .price {
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        select, button {
+            padding: 8px;
+            margin-top: 8px;
+            width: 100%;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #d4af37;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background-color: #b8860b;
+        }
+
+        footer {
+            background-color: #fff8dc;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hooked by Maelijah</h1>
+    <p>"Where ever stitch is woven with love"</p>
+</header>
+
+<nav>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Handmade Crochet Creations</h2>
+    <p>Customized with love and care just for you!</p>
+</section>
+
+<section id="products" class="products">
+
+    <div class="product-card">
+        <img src="keychain.jpg" alt="Customized Keychain">
+        <h3>Customized Keychains</h3>
+        <p class="price">₱25</p>
+        <label>Select Yarn Type:</label>
+        <select>
+            <option>Cotton Yarn</option>
+            <option>Polyester Yarn</option>
+            <option>Chunky Yarn</option>
+            <option>Chenille Yarn</option>
+        </select>
+        <button>Add to Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="stuffedtoy.jpg" alt="Customized Stuffed Toy">
+        <h3>Customized Stuffed Toys</h3>
+        <p class="price">₱200</p>
+        <label>Select Yarn Type:</label>
+        <select>
+            <option>Cotton Yarn</option>
+            <option>Polyester Yarn</option>
+            <option>Chunky Yarn</option>
+            <option>Chenille Yarn</option>
+        </select>
+        <button>Add to Order</button>
+    </div>
+
+    <div class="product-card">
+        <img src="cardigan.jpg" alt="Customized Cardigan">
+        <h3>Customized Cardigans</h3>
+        <p class="price">₱800 - ₱1500</p>
+        <label>Select Yarn Type:</label>
+        <select>
+            <option>Cotton Yarn</option>
+            <option>Polyester Yarn</option>
+            <option>Chunky Yarn</option>
+            <option>Chenille Yarn</option>
+        </select>
+        <button>Add to Order</button>
+    </div>
+
+</section>
+
+<footer id="contact">
+    <p>Contact us at: hookedbymaelijah@email.com</p>
+    <p>© 2026 Hooked by Maelijah. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
